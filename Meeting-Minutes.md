@@ -1,3 +1,5 @@
+# Meeting Minutes 1: October 14, 2025
+
 Members Attending: Deepika, Shula, Cooper, Kimi
 
 ### Attendance
@@ -9,6 +11,6 @@ Members Attending: Deepika, Shula, Cooper, Kimi
 - [ ] Linh
 
 ### Work distribution:
-Backlog: Linh, Zanab
-UI Mockup/Storyboard: Kimi, Cooper
-CRC Cards: Deepika, Shula
+* Backlog: Linh, Zanab
+* UI Mockup/Storyboard: Kimi, Cooper
+* CRC Cards: Deepika, Shula
