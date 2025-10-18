@@ -6,8 +6,8 @@
        width="600"; border-radius:15px; display:block;">
 </div>
 
-### Table of Contents
-[👥 Members](https://github.com/CMPUT301F25virtue1/virtue1-events/wiki/Members)
+## Table of Contents
+### [👥 Members](https://github.com/CMPUT301F25virtue1/virtue1-events/wiki/Members)
 
 [🗓️ Meetings](https://github.com/CMPUT301F25virtue1/virtue1-events/wiki/Meeting-Minutes)
 
