@@ -1,33 +1,64 @@
 <html>
 <body>
 <h1>Product Backlog</h1>
-<p>This page contains all of the user stories planned to be added to 0xFFFFFF, sorted by highest risk level and story points. Future plans for implementing user stories (e.g., in-progress and planned updates) will be maintained in their own separate locations. To see a detailed view of user stories in progress, see our <a href="https://github.com/orgs/CMPUT301F22T02/projects/2">Kanban board here!</a></p>
-<p>We have assigned each user story a risk level from low–high, and story points on a scale from 1–7 based on an average of each member's interpretation of the user stories. This backlog is not final — expect the story points and risk levels to change as the project continues.</p>
+<p>This backlog lists all user stories for the <strong>Event Lottery System App</strong> (CMPUT 301 project), grouped by role and sorted roughly by priority and complexity.</p>
 
-User Story Code | User Story Description | Risk level | Story Points
+User Story Code | User Story Description | Risk Level | Story Points
 -- | -- | -- | --
-US 01.01.01 | As a meal planner, I want to add an ingredient, with a brief description, best before date, location, amount, unit, and ingredient category. | high | 6
-US 02.01.01 | As a meal planner, I want to add a recipe, with title, preparation time, number of servings, recipe category, comments, photograph, and list of ingredients. | high | 6
-US 02.02.01 | As a meal planner, I want to add an ingredient to a recipe, with a brief description, amount, unit, and ingredient category. | high | 6
-US 03.01.01 | As a meal planner, I want to make a meal plan, for several upcoming days of meals, based on choosing from my recipes or individually from my ingredient storage. | high | 6
-US 04.03.01 | As a meal planner, I want to sort the shopping list of ingredients by description or category. | high | 5
-US 04.05.01 | As a meal planner, I want to add ingredients I have picked up to my ingredient storage, reminding me to complete details like location, actual amount, and unit. | high | 5
-US 02.08.01 | As a meal planner, I want to sort the list of recipes by title, preparation time, number of servings, or recipe category. | medium | 4
-US 01.03.01 | As a meal planner, I want to edit the details of an ingredient. | medium | 4
-US 01.06.01 | As a meal planner, I want to sort the list of ingredients by description, best before date, location, and ingredient category. | medium | 4
-US 02.05.01 | As a meal planner, I want to edit the details of a recipe, including the ingredients. | medium | 3
-US 03.02.01 | As a meal planner, I want to scale my recipes to adjust the number of servings for the meal plan. | medium | 3
-US 04.01.01 | As a meal planner, I want to view a shopping list of ingredients that I need to buy, based on my ingredient storage and meal plan. | medium | 3
-US 04.02.01 | As a meal planner, I want each ingredient on the shopping list to show its description, amount, unit, and ingredient category. | low | 2
-US 04.04.01 | As a meal planner, I want to note that I have picked up an ingredient on the shopping list. | low | 2
-US 01.02.01 | As a meal planner, I want to view an ingredient and its details. | low | 1
-US 01.04.01 | As a meal planner, I want to delete an ingredient. | low | 1
-US 01.05.01 | As a meal planner, I want to see a list of my ingredients. | low | 1
-US 02.03.01 | As a meal planner, I want to delete an ingredient from a recipe. | low | 1
-US 02.04.01 | As a meal planner, I want to view a recipe and its details. | low | 1
-US 02.06.01 | As a meal planner, I want to delete a recipe. | low | 1
-US 02.07.01 | As a meal planner, I want to see a list of my recipes. | low | 1
+US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | high | 6
+US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event. | high | 6
+US 01.01.03 | As an entrant, I want to see a list of events I can join. | high | 5
+US 01.01.04 | As an entrant, I want to filter events by my interests and availability. | high | 5
+US 01.02.01 | As an entrant, I want to provide my personal information (name, email, optional phone). | medium | 4
+US 01.02.02 | As an entrant, I want to update my profile information. | medium | 4
+US 01.02.03 | As an entrant, I want to view my registration history and lottery outcomes. | medium | 3
+US 01.02.04 | As an entrant, I want to delete my profile. | low | 2
+US 01.04.01 | As an entrant, I want to receive a notification when I am chosen in the lottery. | high | 6
+US 01.04.02 | As an entrant, I want to receive a notification when I am not chosen. | medium | 3
+US 01.04.03 | As an entrant, I want to opt out of notifications. | low | 2
+US 01.05.01 | As an entrant, I want another chance to be chosen if someone declines. | high | 5
+US 01.05.02 | As an entrant, I want to accept an invitation to register when chosen. | high | 5
+US 01.05.03 | As an entrant, I want to decline an invitation to participate. | medium | 3
+US 01.05.04 | As an entrant, I want to see how many entrants are on an event’s waiting list. | low | 2
+US 01.05.05 | As an entrant, I want to be informed of the lottery selection criteria. | low | 2
+US 01.06.01 | As an entrant, I want to view event details by scanning a promotional QR code. | high | 6
+US 01.06.02 | As an entrant, I want to register for an event directly from its details page. | high | 5
+US 01.07.01 | As an entrant, I want the app to identify me automatically by device. | medium | 3
+US 02.01.01 | As an organizer, I want to create a new event and generate a QR code. | high | 6
+US 02.01.04 | As an organizer, I want to set a registration period for my event. | high | 5
+US 02.02.01 | As an organizer, I want to view the list of entrants in my waiting list. | medium | 4
+US 02.02.02 | As an organizer, I want to view on a map where entrants joined from. | medium | 4
+US 02.02.03 | As an organizer, I want to enable or disable geolocation requirements. | low | 2
+US 02.03.01 | As an organizer, I want to limit how many entrants can join the waiting list. | medium | 3
+US 02.04.01 | As an organizer, I want to run the lottery to select entrants for participation. | high | 6
+US 02.05.01 | As an organizer, I want to notify selected entrants and handle declines automatically. | high | 6
+US 02.06.01 | As an organizer, I want to upload an event poster image. | medium | 3
+US 02.07.01 | As an organizer, I want to cancel an event or remove selected entrants. | medium | 4
+US 03.01.01 | As an administrator, I want to manage users, events, and monitor system performance. | high | 6
+US 03.02.01 | As an administrator, I want to oversee Firebase integration and ensure fairness in draws. | high | 5
+US 03.03.01 | As an administrator, I want to generate analytics reports for app usage. | medium | 4
 
+
+<hr>
+<h3>🧩 Key Features Summary</h3>
+<ul>
+<li>
+<p><strong>Pooling System</strong> – organizers draw winners from a waiting list.</p>
+</li>
+<li>
+<p><strong>QR Code Scanning</strong> – entrants can scan event posters to join or view details.</p>
+</li>
+<li>
+<p><strong>Firebase Integration</strong> – event, attendee, and check-in data stored in Firebase.</p>
+</li>
+<li>
+<p><strong>Role Separation</strong> – entrant / organizer / admin each have unique permissions.</p>
+</li>
+<li>
+<p><strong>Image Upload &amp; Geolocation</strong> – optional poster and map verification.</p>
+</li>
+</ul>
+<hr>
 
 <h2>User Story References (with mockups)</h2>
 <p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/1">US 01.01.01</a><br>
