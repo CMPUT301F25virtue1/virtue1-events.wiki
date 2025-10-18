@@ -8,3 +8,45 @@
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
 | User can click logout to access the starting (or login) page               | Starting_Screen      |
+
+
+## MyEventsScreen
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- |
+|                                                                            |                     |
+
+## EditEventPage
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- |
+|                                                                            |                     |
+
+## OrganizerEventPage
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- |
+|                                                                            |                     |
+
+## Location
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- |
+|                                                                            |                     |
+
+## ExploreEventsScreen
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- |
+|                                                                            |                     |
+
+## UserEventPage
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- |
+|                                                                            |                     |
+
+## AddEventPage
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- |
+|                                                                            |                     |
+
+## Profile
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- |
+|                                                                            |                     |
+
