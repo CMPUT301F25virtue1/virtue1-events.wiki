@@ -1,4 +1,4 @@
-### Starting Screen
+# Starting Screen
 ## StartingScreen
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
@@ -10,7 +10,7 @@
 | -------------------------------------------------------------------------- | ------------------- |
 | User can click logout to access the starting (or login) page               | Starting_Screen      |
 
-### My Events Screen (Registered)
+# My Events Screen (Registered)
 ## MyEventsScreen
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
@@ -30,7 +30,7 @@
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
 |                                                                            |                     |
-### Explore Events Screen
+# Explore Events Screen
 ## ExploreEventsScreen
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
