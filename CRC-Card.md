@@ -1,7 +1,8 @@
 ## StartingScreen
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
-| User can click login to go to the page where they can organize events      | Explore_Events_Screen |
+| User can click Login to go to the page where they can organize events      | ExploreEventsScreen |
+| User can click Sign Up for users who just downloaded the app               | SignUpScreen        |
 
 ## ExploreEventsScreen
 | Responsibilities                                                           | Collaborators       |
