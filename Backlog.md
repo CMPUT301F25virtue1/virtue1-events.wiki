@@ -9,23 +9,26 @@ User Story Code | User Story Description | Risk Level | Story Points
 -- | -- | -- | --
 US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | high | 6
 US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event. | medium | 5
-US 01.01.03 | As an entrant, I want to see a list of events I can join. | medium | 5
+US 01.01.03 | As an entrant, I want to be able to see a list of events that I can join the waiting list for. | medium | 5
 US 01.01.04 | As an entrant, I want to filter events by my interests and availability. | high | 6
 US 01.02.01 | As an entrant, I want to provide my personal information (name, email, optional phone). | medium | 4
-US 01.02.02 | As an entrant, I want to update my profile information. | medium | 4
-US 01.02.03 | As an entrant, I want to view my registration history and lottery outcomes. | high | 6
-US 01.02.04 | As an entrant, I want to delete my profile. | medium | 4
-US 01.04.01 | As an entrant, I want to receive a notification when I am chosen in the lottery. | high | 6
-US 01.04.02 | As an entrant, I want to receive a notification when I am not chosen. | medium | 5
-US 01.04.03 | As an entrant, I want to opt out of notifications. | medium | 5
-US 01.05.01 | As an entrant, I want another chance to be chosen if someone declines. | high | 6
-US 01.05.02 | As an entrant, I want to accept an invitation to register when chosen. | medium | 5
-US 01.05.03 | As an entrant, I want to decline an invitation to participate. | medium | 5
-US 01.05.04 | As an entrant, I want to see how many entrants are on an event’s waiting list. | low | 3
-US 01.05.05 | As an entrant, I want to be informed of the lottery selection criteria. | low | 2
-US 01.06.01 | As an entrant, I want to view event details by scanning a promotional QR code. | high | 6
-US 01.06.02 | As an entrant, I want to register for an event directly from its details page. | high | 6
-US 01.07.01 | As an entrant, I want the app to identify me automatically by device. | medium | 3
+US 01.02.02 | As an entrant I want to update information such as name, email and contact information on my profile | medium | 4
+US 01.02.03 | As an entrant, I want to have a history of events I have registered for, whether I was selected or not. | high | 6
+US 01.02.04 |As an entrant, I want to delete my profile if I no longer wish to use the app. | medium | 4
+US 01.04.01 | As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)
+ | high | 6
+US 01.04.02 | As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) | medium | 5
+US 01.04.03 | As an entrant I want to opt out of receiving notifications from organizers and admins | medium | 5
+US 01.05.01 | As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up. | high | 6
+US 01.05.02 | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event. | medium | 5
+US 01.05.03 | As an entrant I want to be able to decline an invitation when chosen to participate in an event. | medium | 5
+US 01.05.04 | As an entrant, I want to know how many total entrants are on the waiting list for an event. | low | 3
+US 01.05.05 | As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process. | low | 2
+US 01.06.01 |  As an entrant I want to view event details within the app by scanning the promotional QR code. | high | 6
+US 01.06.02 | As an entrant I want to be able to be sign up for an event by from the event details.
+
+ | high | 6
+US 01.07.01 | As an entrant, I want to be identified by my device, so that I don't have to use a username and password. | medium | 3
 US 02.01.01 | As an organizer, I want to create a new event and generate a QR code. | high | 6
 US 02.01.04 | As an organizer, I want to set a registration period for my event. | high | 5
 US 02.02.01 | As an organizer, I want to view the list of entrants in my waiting list. | medium | 4
