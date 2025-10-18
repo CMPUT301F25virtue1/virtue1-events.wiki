@@ -8,8 +8,13 @@
 ## ExploreEventsScreen
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
-| User can click logout to access the starting (or login) page               | Starting_Screen     |
-| 
+| Show event details (name, image/poster, capacity, status)                  | UserEventPage       |
+| Display a scrollable list of available events                              | UserEventPage       |
+| Allow users to select an event to view more information                    | UserEventPage       |
+| Allow users to organize a new event by clicking “Organize an Event”        | AddEventPage        |
+| Provide bottom navigation bar to access Profile, Settings, and other screens | ProfileScreen, SettingsScreen, HomeScreen |
+| Display participant counts for each event                                  |                     |
+| Handle event filtering (future feature, not implemented yet)               |                     |
 
 
 # My Events Screen (Registered)
