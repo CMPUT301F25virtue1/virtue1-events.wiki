@@ -1,10 +1,14 @@
 <html>
 <body>
 <h1>Product Backlog</h1>
-<p>This backlog lists all user stories for the **Event Lottery System App** (CMPUT 301 project), grouped by role and sorted roughly by priority and complexity.  
+<p>
+Product Backlog
+
+This backlog lists all user stories for the Event Lottery System App (CMPUT 301 project), grouped by role and sorted roughly by priority and complexity.
 To see a detailed view of user stories in progress, see our [Linko board here!](https://github.com/orgs/CMPUT301F25virtue1/projects/1/views/1)
-We have assigned each user story a risk level (low – high) and story points (1 – 6) based on group consensus and task complexity.
-This backlog is not final — story points and risk levels may evolve as development continues.</p>
+
+We have assigned each user story a risk level from low–high, and story points on a scale from 1–7 based on an average of each member's interpretation of the user stories.
+This backlog is not final — expect the story points and risk levels to change as the project continues.</p>
 
 User Story Code | User Story Description | Risk Level | Story Points
 -- | -- | -- | --
