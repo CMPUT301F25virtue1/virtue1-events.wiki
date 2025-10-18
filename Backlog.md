@@ -15,8 +15,7 @@ US 01.02.01 | As an entrant, I want to provide my personal information (name, em
 US 01.02.02 | As an entrant I want to update information such as name, email and contact information on my profile | medium | 4
 US 01.02.03 | As an entrant, I want to have a history of events I have registered for, whether I was selected or not. | high | 6
 US 01.02.04 |As an entrant, I want to delete my profile if I no longer wish to use the app. | medium | 4
-US 01.04.01 | As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)
- | high | 6
+US 01.04.01 | As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)| high | 6
 US 01.04.02 | As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) | medium | 5
 US 01.04.03 | As an entrant I want to opt out of receiving notifications from organizers and admins | medium | 5
 US 01.05.01 | As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up. | high | 6
@@ -25,24 +24,35 @@ US 01.05.03 | As an entrant I want to be able to decline an invitation when chos
 US 01.05.04 | As an entrant, I want to know how many total entrants are on the waiting list for an event. | low | 3
 US 01.05.05 | As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process. | low | 2
 US 01.06.01 |  As an entrant I want to view event details within the app by scanning the promotional QR code. | high | 6
-US 01.06.02 | As an entrant I want to be able to be sign up for an event by from the event details.
-
- | high | 6
+US 01.06.02 | As an entrant I want to be able to be sign up for an event by from the event details. | high | 6
 US 01.07.01 | As an entrant, I want to be identified by my device, so that I don't have to use a username and password. | medium | 3
-US 02.01.01 | As an organizer, I want to create a new event and generate a QR code. | high | 6
-US 02.01.04 | As an organizer, I want to set a registration period for my event. | high | 5
-US 02.02.01 | As an organizer, I want to view the list of entrants in my waiting list. | medium | 4
-US 02.02.02 | As an organizer, I want to view on a map where entrants joined from. | medium | 4
-US 02.02.03 | As an organizer, I want to enable or disable geolocation requirements. | low | 2
+US 02.01.01 | As an organizer, I want to create a new event and generate a QR code. | medium | 2
+US 02.01.04 | As an organizer, I want to set a registration period for my event. | high | 3
+US 02.02.01 | As an organizer, I want to view the list of entrants in my waiting list. | medium | 3
+US 02.02.02 | As an organizer, I want to view on a map where entrants joined from. | high | 4
+US 02.02.03 | As an organizer, I want to enable or disable geolocation requirements. | medium | 2
 US 02.03.01 | As an organizer, I want to limit how many entrants can join the waiting list. | medium | 3
-US 02.04.01 | As an organizer, I want to run the lottery to select entrants for participation. | high | 6
-US 02.05.01 | As an organizer, I want to notify selected entrants and handle declines automatically. | high | 6
-US 02.06.01 | As an organizer, I want to upload an event poster image. | medium | 3
-US 02.07.01 | As an organizer, I want to cancel an event or remove selected entrants. | medium | 4
-US 03.01.01 | As an administrator, I want to manage users, events, and monitor system performance. | high | 6
-US 03.02.01 | As an administrator, I want to oversee Firebase integration and ensure fairness in draws. | high | 5
-US 03.03.01 | As an administrator, I want to generate analytics reports for app usage. | medium | 4
-
+US 02.04.01 | As an organizer, I want to run the lottery to select entrants for participation. | low | 2
+US 02.04.02 | As an organizer I want to update an event poster to provide visual information to entrants. | low | 2
+US 02.05.01 | As an organizer I want to send a notification to chosen entrants to sign up for events.This is the notification that they "won" the lottery. | low | 2
+US 02.05.02 | As an organizer I want to set the system to sample a specified number of attendees to register for the event.| high | 4
+US 02.05.03 | As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation.| low | 2
+US 02.06.01 | As an organizer I want to view a list of all chosen entrants who are invited to apply.| medium | 4
+US 02.06.02 | As an organizer I want to see a list of all the cancelled entrants.| medium | 6
+US 02.06.03 | As an organizer I want to see a final list of entrants who enrolled for the event.| medium | 3
+US 02.06.04 | As an organizer I want to cancel entrants that did not sign up for the event.| low | 2
+US 02.06.05 | As an organizer I want to export a final list of entrants who enrolled for the event in CSV format| medium | 5
+US 02.07.01 | As an organizer I want to send notifications to all entrants on the waiting list | medium | 2
+US 02.07.02 | As an organizer I want to send notifications to all selected entrants | medium | 2
+US 02.07.03 | As an organizer I want to send a notification to all cancelled entrants | medium | 2
+US 03.01.01 | As an administrator, I want to be able to remove events | low | 2
+US 03.02.01 | As an administrator, I want to be able to remove profiles | medium | 5
+US 03.03.01 | As an administrator, I want to be able to remove images | low | 2
+US 03.04.01 | As an administrator, I want to be able to browse events | medium | 3
+US 03.05.01 | As an administrator, I want to be able to browse profiles | medium | 4
+US 03.06.01 | As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary. | medium | 5
+US 03.07.01 | As an administrator I want to remove organizers that violate app policy | high | 6
+US 03.08.01 | As an administrator, I want to review logs of all notifications sent to entrants by organizers | high | 6
 
 <hr>
 <h3>🧩 Key Features Summary</h3>
