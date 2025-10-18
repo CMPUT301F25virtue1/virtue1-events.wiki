@@ -1,28 +1,30 @@
 <html>
 <body>
 <h1>Product Backlog</h1>
-<p>This backlog lists all user stories for the <strong>Event Lottery System App</strong> (CMPUT 301 project), grouped by role and sorted roughly by priority and complexity.</p>
+<p>This backlog lists all user stories for the <strong>Event Lottery System App</strong> (CMPUT 301 project), grouped by role and sorted roughly by priority and complexity.
+We have assigned each user story a risk level (low – high) and story points (1 – 6) based on group consensus and task complexity.
+This backlog is not final — story points and risk levels may evolve as development continues.</p>
 
 User Story Code | User Story Description | Risk Level | Story Points
 -- | -- | -- | --
 US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | high | 6
-US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event. | high | 6
-US 01.01.03 | As an entrant, I want to see a list of events I can join. | high | 5
-US 01.01.04 | As an entrant, I want to filter events by my interests and availability. | high | 5
+US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event. | medium | 5
+US 01.01.03 | As an entrant, I want to see a list of events I can join. | medium | 5
+US 01.01.04 | As an entrant, I want to filter events by my interests and availability. | high | 6
 US 01.02.01 | As an entrant, I want to provide my personal information (name, email, optional phone). | medium | 4
 US 01.02.02 | As an entrant, I want to update my profile information. | medium | 4
-US 01.02.03 | As an entrant, I want to view my registration history and lottery outcomes. | medium | 3
-US 01.02.04 | As an entrant, I want to delete my profile. | low | 2
+US 01.02.03 | As an entrant, I want to view my registration history and lottery outcomes. | high | 6
+US 01.02.04 | As an entrant, I want to delete my profile. | medium | 4
 US 01.04.01 | As an entrant, I want to receive a notification when I am chosen in the lottery. | high | 6
-US 01.04.02 | As an entrant, I want to receive a notification when I am not chosen. | medium | 3
-US 01.04.03 | As an entrant, I want to opt out of notifications. | low | 2
-US 01.05.01 | As an entrant, I want another chance to be chosen if someone declines. | high | 5
-US 01.05.02 | As an entrant, I want to accept an invitation to register when chosen. | high | 5
-US 01.05.03 | As an entrant, I want to decline an invitation to participate. | medium | 3
-US 01.05.04 | As an entrant, I want to see how many entrants are on an event’s waiting list. | low | 2
+US 01.04.02 | As an entrant, I want to receive a notification when I am not chosen. | medium | 5
+US 01.04.03 | As an entrant, I want to opt out of notifications. | medium | 5
+US 01.05.01 | As an entrant, I want another chance to be chosen if someone declines. | high | 6
+US 01.05.02 | As an entrant, I want to accept an invitation to register when chosen. | medium | 5
+US 01.05.03 | As an entrant, I want to decline an invitation to participate. | medium | 5
+US 01.05.04 | As an entrant, I want to see how many entrants are on an event’s waiting list. | low | 3
 US 01.05.05 | As an entrant, I want to be informed of the lottery selection criteria. | low | 2
 US 01.06.01 | As an entrant, I want to view event details by scanning a promotional QR code. | high | 6
-US 01.06.02 | As an entrant, I want to register for an event directly from its details page. | high | 5
+US 01.06.02 | As an entrant, I want to register for an event directly from its details page. | high | 6
 US 01.07.01 | As an entrant, I want the app to identify me automatically by device. | medium | 3
 US 02.01.01 | As an organizer, I want to create a new event and generate a QR code. | high | 6
 US 02.01.04 | As an organizer, I want to set a registration period for my event. | high | 5
