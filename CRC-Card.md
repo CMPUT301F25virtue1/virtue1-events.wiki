@@ -8,7 +8,9 @@
 ## ExploreEventsScreen
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
-| User can click logout to access the starting (or login) page               | Starting_Screen      |
+| User can click logout to access the starting (or login) page               | Starting_Screen     |
+| 
+
 
 # My Events Screen (Registered)
 ## MyEventsScreen
