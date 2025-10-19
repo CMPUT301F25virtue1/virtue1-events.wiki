@@ -1,4 +1,4 @@
-# Starting Screen
+# Startup Screen Actions
 ## StartingScreen
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
