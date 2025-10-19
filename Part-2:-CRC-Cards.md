@@ -53,7 +53,7 @@
 | Enable uploading or changing event posters |
 | Allow editing of event description, rules, and location | 
 | Validate user inputs before saving |
-| Save modified event data and update event list in MyEventsScreen | MyEventsScreen, Database |
+| Save modified event data and update event list in MyEventsScreen | MyEventsScreen, EventDatabaseHandler |
 | Navigate back to MyEventsScreen after successful edit | MyEventsScreen |
 
 ## OrganizerEventPage
@@ -71,7 +71,7 @@
 | Allow organizers to set or edit event location | EditEventPage |
 | Integrate with GPS or manual input field for address entry | 
 | Show real-time updates or map preview |
-| Store updated location data in event record | Database |
+| Store updated location data in event record | EventDatabaseHandler |
 | Navigate back to OrganizerEventPage after saving location | OrganizerEventPage | 
 
 # User Event Actions
@@ -115,7 +115,7 @@
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
 | Display editable user information such as name, email, and profile picture | ProfileScreen|
-| Allow users to update their profile details and save changes | SettingsScreen, (Database-not sure) |
+| Allow users to update their profile details and save changes | SettingsScreen, UserDatabaseHandler |
 | Validate and save updated profile information | ProfileScreen, SettingsScreen |
 | Provide a “Save” or “Update” button that returns user to their profile page | ProfileScreen
 | Include a navigation option (back button or menu) to return to ProfileScreen | ProfileScreen |
@@ -127,11 +127,11 @@
 | -------------------------------------------------------------------------- | ------------------- |
 | Display app settings and user preferences such as notifications, theme, and privacy options | ProfileScreen, ExploreEventsScreen |
 | Provide access to account management actions (logout, delete account) | StartupScreen |
-| Display Lottery System Guidelines section (embedded informational panel) |
+| Display Lottery System Guidelines section (embedded informational panel) | GuidelinesDialogFragment |
 | Provide Delete Profile action and navigate to confirmation screen before permanent deletion | StartupScreen |
 | Handle “Yes, Delete” and “No, Go Back” buttons for safe account management | StartupScreen |
 | Enable navigation to Profile or Explore Events screens through bottom navigation(Profile, Events, Notifications, Settings) | ProfileScreen, ExploreEventsScreen, NotificationsScreen |
-Save any updated settings preferences | (Database-not sure) |
+Save any updated settings preferences | UserDatabaseHandler |
 
 
 # Admin Action
@@ -181,15 +181,21 @@ Save any updated settings preferences | (Database-not sure) |
 ## UserDatabaseHandler
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
-| Perform CRUD operations on User data (create, read, update, delete) | UserDatabase |
-| Retrieve user profiles during login | StartupScreen, SettingsScreen |
+| Perform CRUD operations on User data (create, read, update, delete) | EditProfilePage, ProfileScreen, SettingsScreen, UserDatabase |
+| Retrieve user profiles during login | ProfileScreen |
+| Update user preferences such as notifications and privacy settings | SettingsScreen |
+| Handle user authentication and link user IDs to events | EventDatabaseHandler, LoginScreen |
+| Ensure synchronization between user profiles and event participation data | EventDatabaseHandler |
+
 
 ## EventDatabaseHandler
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- | 
-| Perform CRUD operations on event data | EventDatabase |
+| Perform CRUD operations on event data | EditEventPage, MyEventsScreen, AddEventPage, EventDatabase |
 | Retrieve event lists for ExploreEventsScreen and MyEventsScreen | ExploreEventsScreen, MyEventsScreen |
 | Update participant data, waitlist status, and lottery results | OrganizerEventPage |
+| Provide event details to UI screens when requested | EditEventPage, OrganizerEventPage | 
+| Handle saving and retrieving event location details | Location |
 
 
 # Dialog Fragments
