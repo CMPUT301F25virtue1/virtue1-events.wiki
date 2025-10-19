@@ -66,6 +66,7 @@
 
 
 
+# Profile Screen
 ## Profile
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
@@ -79,9 +80,19 @@
 | -------------------------------------------------------------------------- | ------------------- |
 |                                                                            |                     |
 
-## Settings
+
+# Setting Action
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
-|                                                                            |                     |
+
+
+# Admin Action
+## SettingsScreen
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- |
+| Provide access to administrative tools and settings                        |                     |                                                    | Display options to view analytics, manage users, or approve events         |                     |
+| Allow navigation to Admin Panel                                            |                     |
+ 
+
 
 
