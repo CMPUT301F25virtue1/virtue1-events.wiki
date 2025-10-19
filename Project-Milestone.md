@@ -3,7 +3,7 @@
 ## Project Part 2
 - [Backlog](https://github.com/CMPUT301F25virtue1/virtue1-events/wiki/Backlog)
 - [CRC Card](https://github.com/CMPUT301F25virtue1/virtue1-events/wiki/CRC-Card)
-- [Story Board](https://github.com/CMPUT301F25virtue1/virtue1-events/wiki/Story-Board)
+- [User Interface Mockups](https://github.com/CMPUT301F25virtue1/virtue1-events/wiki/Part-2:-User-Interface-Mockups)
 
 ## Project Part 3
 
