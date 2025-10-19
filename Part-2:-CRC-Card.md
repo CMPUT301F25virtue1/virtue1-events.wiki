@@ -32,6 +32,10 @@
 | -------------------------------------------------------------------------- | ------------------- |
 | Display a list of events the user has organized or registered for | ExploreEventsScreen, UserEventPage |
 
+## CustomNotificationPage
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- |
+|  
 
 ## EditEventPage
 | Responsibilities                                                           | Collaborators       |
