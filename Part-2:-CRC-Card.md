@@ -35,7 +35,7 @@
 ## CustomNotificationPage
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
-|  
+
 
 ## EditEventPage
 | Responsibilities                                                           | Collaborators       |
