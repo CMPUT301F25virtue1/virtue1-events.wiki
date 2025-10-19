@@ -42,23 +42,38 @@
 | -------------------------------------------------------------------------- | ------------------- |
 | Allow organizers to create and send custom notifications to event participants | OrganizerEventPage, MyEventsScreen |
 | Provide text input fields for writing messages or announcements | OrganizerEventPage |
-| 
+| Integrate with event selection to choose recipient groups | MyEventsScreen |
+| Navigate back to OrganizerEventPage after sending notifications | OrganizerEventPage |
 
 
 ## EditEventPage
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
-|                                                                            |                     |
+| Display event editing interface for existing events (update title, poster, date, time, capacity) | OrganizerEventPage, AddEventPage |
+| Enable uploading or changing event posters |
+| Allow editing of event description, rules, and location | 
+| Validate user inputs before saving |
+| Save modified event data and update event list in MyEventsScreen | MyEventsScreen, Database |
+| Navigate back to MyEventsScreen after successful edit | MyEventsScreen |
 
 ## OrganizerEventPage
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
-|                                                                            |                     |
+| Display all information about the organizer’s event, including entrants, statistics, and notifications | MyEventsScreen |
+| Provide access to “Entrants” tab to view registered participants |
+| Allow navigation to EditEventPage or Location for event management | EditEventPage |
+| Display event poster and details using the Poster UI element | AddEventPage |
 
 ## Location
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
-|                                                                            |                     |
+| Display event venue details and map visualization | OrganizerEventPage, AddEventPage |
+| Allow organizers to set or edit event location | EditEventPage |
+| Integrate with GPS or manual input field for address entry | 
+| Show real-time updates or map preview |
+| Store updated location data in event record | Database |
+| Navigate back to OrganizerEventPage after saving location | OrganizerEventPage | 
+
 # User Event Actions
 ## ExploreEventsScreen
 | Responsibilities                                                           | Collaborators       |
@@ -87,7 +102,6 @@
 | Navigate back to Explore Events after saving                               | ExploreEventsScreen |
 
 
-
 # Profile Screen
 ## Profile
 | Responsibilities                                                           | Collaborators       |
@@ -107,12 +121,16 @@
 | Include a navigation option (back button or menu) to return to ProfileScreen | ProfileScreen |
 
 
+
 # Setting Action
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
 | Display app settings and user preferences such as notifications, theme, and privacy options | ProfileScreen, ExploreEventsScreen |
 | Provide access to account management actions (logout, delete account) | StartupScreen |
-| Enable navigation to Profile or Explore Events screens through bottom navigation | ProfileScreen, ExploreEventsScreen |
+| Display Lottery System Guidelines section (embedded informational panel) |
+| Provide Delete Profile action and navigate to confirmation screen before permanent deletion | StartupScreen |
+| Handle “Yes, Delete” and “No, Go Back” buttons for safe account management | StartupScreen |
+| Enable navigation to Profile or Explore Events screens through bottom navigation(Profile, Events, Notifications, Settings) | ProfileScreen, ExploreEventsScreen, NotificationsScreen |
 Save any updated settings preferences | (Database-not sure) |
 
 
@@ -120,14 +138,77 @@ Save any updated settings preferences | (Database-not sure) |
 ## SettingsScreen
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
-| Provide access to administrative tools and settings                        |                     |                                                    | Display options to view analytics, manage users, or approve events         |                     |
-| Allow navigation to Admin Panel                                            |                     |
+| Provide access to administrative tools and settings                        |AdminPage|                                                    
+| Display options to view analytics, manage users, or approve events         |                     |
+| Allow navigation between regular user settings and administrative functions | AdminPage, StartupScreen |
+| Display admin-specific notifications or system messages | NotificationScreen |
+
 ## AdminPage
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
+| Display administrative dashboard with panels for Logs, Images, and Profiles | SettingsScreen |
+| Enable administrators to view, review, and manage user-generated content | Database |
+| Provide navigation back to Settings or Home | SettingsScreen, StartupScreen |
 
- 
- 
+# Database Actions
+## User
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- |
+| Store user attributes such as name, email, role (user/organizer/admin), and preferences | UserDatabaseHandler |
+| Manage user state (logged in, logged out) | StartupScreen, SettingsScreen |
+| Serve as a data model for event participation and notifications | Event |
+
+## Event
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- |
+| Represent event attributes such as name, date, capacity, description, location, and poster | EventDatabaseHandler |
+| Maintain lists of participants, waitlisted users, and organizers | User |
+| Provide methods for registration, sampling (lottery), and cancellation | OrganizerEventPage, UserEventPage | 
+| Validate and format event data for display | ExploreEventsScreen, MyEventsScreen |
+
+## UserDatabase
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- |
+| Define schema and structure of the User table (columns, keys, indices) | UserDatabaseHandler |
+
+## EventDatabase
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- |
+| Define schema and structure of the Event table | EventDatabaseHandler |
+| Handle creation, upgrade, and deletion of event-related records |
+| Manage relationships between Event and User (organizers and participants) | UserDatabase, EventDatabaseHandler |
+
+## UserDatabaseHandler
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- |
+| Perform CRUD operations on User data (create, read, update, delete) | UserDatabase |
+| Retrieve user profiles during login | StartupScreen, SettingsScreen |
+
+## EventDatabaseHandler
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- | 
+| Perform CRUD operations on event data | EventDatabase |
+| Retrieve event lists for ExploreEventsScreen and MyEventsScreen | ExploreEventsScreen, MyEventsScreen |
+| Update participant data, waitlist status, and lottery results | OrganizerEventPage |
 
 
+# Dialog Fragments
+## QRCodeDialogFragment
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- | 
+| Generate and display a QR code for an event | OrganizerEventPage, AddEventPage |
+| Use event details (ID, name) to encode in QR format | EventDatabaseHandler |
+| Close and return control to OrganizerEventPage | OrganizerEventPage |
 
+## FilterDialogFragment
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- | 
+| Provide filter and sorting options for events in ExploreEventsScreen | ExploreEventsScreen |
+| Allow users to filter by date, category, location, or availability | EventDatabaseHandler | 
+| Apply selected filters and refresh event list view | ExploreEventsScreen |
+
+## GuidelinesDialogFragment 
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- | 
+| Display Lottery System Guidelines or app usage rules | SettingsScreen |
+| Allow user to close or acknowledge guidelines | SettingsScreen |
