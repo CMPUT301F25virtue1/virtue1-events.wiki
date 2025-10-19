@@ -14,7 +14,7 @@
 | Allow users to organize a new event by clicking “Organize an Event”        | AddEventPage        |
 | Provide bottom navigation bar to access Profile, Settings, and other screens | ProfileScreen, SettingsScreen, HomeScreen |
 | Display participant counts for each event                                  |                     |
-| Handle event filtering (future feature, not implemented yet)               |                     |
+| Handle event filtering (implemented)               |                     |
 
 
 # Organizer Event Actions
@@ -31,7 +31,7 @@
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
 | Display a list of events the user has organized or registered for | ExploreEventsScreen, UserEventPage |
-| Separate events into categories such as “Organized” and “Joined” | OrganizerEventPage, UserEventPage |
+| Separate events into categories such as “Organized” and “Register” | OrganizerEventPage, UserEventPage |
 | Allow users to view event details or manage their participation | UserEventPage, OrganizerEventPage |
 | Provide navigation to edit or delete organized events | EditEventPage, OrganizerEventPage |
 | Enable users to navigate to the “Add Event” page to organize new events | AddEventPage |
