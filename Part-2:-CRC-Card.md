@@ -82,12 +82,20 @@
 ## EditProfilePage
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
-|                                                                            |                     |
+| Display editable user information such as name, email, and profile picture | ProfileScreen|
+| Allow users to update their profile details and save changes | SettingsScreen, (Database-not sure) |
+| Validate and save updated profile information | ProfileScreen, SettingsScreen |
+| Provide a “Save” or “Update” button that returns user to their profile page | ProfileScreen
+| Include a navigation option (back button or menu) to return to ProfileScreen | ProfileScreen |
 
 
 # Setting Action
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
+| Display app settings and user preferences such as notifications, theme, and privacy options | ProfileScreen, ExploreEventsScreen |
+| Provide access to account management actions (logout, delete account) | StartupScreen |
+| Enable navigation to Profile or Explore Events screens through bottom navigation | ProfileScreen, ExploreEventsScreen |
+Save any updated settings preferences | (Database-not sure) |
 
 
 # Admin Action
