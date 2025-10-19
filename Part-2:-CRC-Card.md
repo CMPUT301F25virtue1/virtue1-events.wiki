@@ -17,7 +17,11 @@
 | Handle event filtering (future feature, not implemented yet)               |                     |
 
 
-# My Events Screen (Registered)
+# Organizer Event Actions (I feel like we dont need all this but lmk)
+## NotificationsScreen
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- |
+
 ## MyEventsScreen
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
