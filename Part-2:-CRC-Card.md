@@ -21,11 +21,17 @@
 ## NotificationsScreen
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
+| Display a list of notifications related to organized and attended events | OrganizerEventPage, UserEventPage | 
+| Show updates such as new entrants, event cancellations, or reminders | OrganizerEventPage |
+| Enable navigation back to the organizer dashboard or home screen | OrganizerEventPage, ExploreEventsScreen |
+| Provide access to detailed event pages from corresponding notifications | UserEventPage |
+| Display visual indicators for unread notifications | OrganizerEventPage |
 
 ## MyEventsScreen
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
-|                                                                            |                     |
+| Display a list of events the user has organized or registered for | ExploreEventsScreen, UserEventPage |
+
 
 ## EditEventPage
 | Responsibilities                                                           | Collaborators       |
