@@ -31,10 +31,18 @@
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
 | Display a list of events the user has organized or registered for | ExploreEventsScreen, UserEventPage |
+| Separate events into categories such as “Organized” and “Joined” | OrganizerEventPage, UserEventPage |
+| Allow users to view event details or manage their participation | UserEventPage, OrganizerEventPage |
+| Provide navigation to edit or delete organized events | EditEventPage, OrganizerEventPage |
+| Enable users to navigate to the “Add Event” page to organize new events | AddEventPage |
+| Include bottom navigation bar to access Profile, Settings, and Explore screens | ProfileScreen, SettingsScreen, ExploreEventsScreen |
 
 ## CustomNotificationPage
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
+| Allow organizers to create and send custom notifications to event participants | OrganizerEventPage, MyEventsScreen |
+| Provide text input fields for writing messages or announcements | OrganizerEventPage |
+| 
 
 
 ## EditEventPage
