@@ -51,7 +51,7 @@
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
 |                                                                            |                     |
-# Explore Events Screen
+# User Event Actions
 ## ExploreEventsScreen
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
