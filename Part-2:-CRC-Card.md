@@ -17,7 +17,7 @@
 | Handle event filtering (future feature, not implemented yet)               |                     |
 
 
-# Organizer Event Actions (I feel like we dont need all this but lmk)
+# Organizer Event Actions
 ## NotificationsScreen
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
@@ -114,6 +114,11 @@ Save any updated settings preferences | (Database-not sure) |
 | -------------------------------------------------------------------------- | ------------------- |
 | Provide access to administrative tools and settings                        |                     |                                                    | Display options to view analytics, manage users, or approve events         |                     |
 | Allow navigation to Admin Panel                                            |                     |
+## AdminPage
+| Responsibilities                                                           | Collaborators       |
+| -------------------------------------------------------------------------- | ------------------- |
+
+ 
  
 
 
