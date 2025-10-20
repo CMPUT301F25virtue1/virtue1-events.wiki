@@ -14,7 +14,7 @@
 | Allow users to organize a new event by clicking “Organize an Event”        | AddEventPage        |
 | Provide bottom navigation bar to access Profile, Settings, and other screens | ProfileScreen, SettingsScreen, HomeScreen |
 | Display participant counts for each event                                  |                     |
-| Handle event filtering (implemented)               |                     |
+| Handle event filtering| FilterDialogFragment |
 
 
 # Organizer Event Actions
@@ -60,19 +60,22 @@
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
 | Display all information about the organizer’s event, including entrants, statistics, and notifications | MyEventsScreen |
-| Provide access to “Entrants” tab to view registered participants |
-| Allow navigation to EditEventPage or Location for event management | EditEventPage |
+| Provide access to “Entrants” tab to view registered participants (Invited, Signed Up, Cancelled) | EventDatabaseHandler |
+| Allow organizers to sample entrants when event capacity is reached | **EventDatabaseHandler** |
+| Display system message when sampling is unavailable (e.g., before registration deadline) | EventDatabaseHandler |
+| Allow organizers to send notifications to all or selected entrants (Invited/Signed Up/Cancelled) | EventDatabaseHandler, NotificationsScreen |
+| Enable navigation to EditEventPage or OrganizerLocationPage for event management | EditEventPage, OrganizerLocationPage |
 | Display event poster and details using the Poster UI element | AddEventPage |
+| Allow viewing of generated event QR code for sharing | QRCodeDialogFragment |
+| Provide navigation back to MyEventsScreen | MyEventsScreen |
 
 ## Location
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
-| Display event venue details and map visualization | OrganizerEventPage, AddEventPage |
-| Allow organizers to set or edit event location | EditEventPage |
-| Integrate with GPS or manual input field for address entry | 
-| Show real-time updates or map preview |
-| Store updated location data in event record | EventDatabaseHandler |
-| Navigate back to OrganizerEventPage after saving location | OrganizerEventPage | 
+| Display map visualization of entrants’ locations for a specific event | OrganizerEventPage, EventDatabaseHandler |
+| Retrieve real-time or most recent entrant location data from the database | EventDatabaseHandler |
+| Show participant markers or indicators on the map | OrganizerEventPage |
+| Provide navigation back to OrganizerEventPage after viewing locations | OrganizerEventPage |
 
 # User Event Actions
 ## ExploreEventsScreen
@@ -87,18 +90,18 @@
 ## UserEventPage
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
-| Display selected event’s details (name, description, poster, capacity)     | ExploreEventsScreen |
-| Allow users to join waitlist for the event                                 |                     |
-| Show uploaded event poster                                                 |                     |
-| Navigate back to Explore Events or forward to Poster view                  | ExporeEvents, AddEventPage |
+| Display selected event’s details (name, description, poster, capacity)     | ExploreEventsScreen, EventDatabaseHandler |
+| Allow users to join waitlist for the event                                 | EventDatabaseHandler |
+| Show uploaded event poster                                                 | ExploreEventsScreen, EventDatabaseHandler |
+| Navigate back to Explore Events or forward to Poster view                  | ExploreEventsScreen, AddEventPage |
 
 ## AddEventPage
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
-| Allow user to create or edit event information                             | ExploreEventsScreen |
-| Enable users to upload or edit event poster                                |                     |
-| Capture event details such as name, capacity, location, time, and description |                  |
-| Save and post new event                                                    | ExploreEventsScreen |
+| Allow user to create or edit event information                             | ExploreEventsScreen, EventDatabaseHandler |
+| Enable users to upload or edit event poster                                | EventDatabaseHandler |
+| Capture event details such as name, capacity, location, time, and description | EventDatabaseHandler |
+| Save and post new event                                                    | ExploreEventsScreen, EventDatabaseHandler |
 | Navigate back to Explore Events after saving                               | ExploreEventsScreen |
 
 
@@ -147,7 +150,7 @@ Save any updated settings preferences | UserDatabaseHandler |
 | Responsibilities                                                           | Collaborators       |
 | -------------------------------------------------------------------------- | ------------------- |
 | Display administrative dashboard with panels for Logs, Images, and Profiles | SettingsScreen |
-| Enable administrators to view, review, and manage user-generated content | Database |
+| Enable administrators to view, review, and manage user-generated content | UserDatabase, EventDatabase |
 | Provide navigation back to Settings or Home | SettingsScreen, StartupScreen |
 
 # Database Actions
