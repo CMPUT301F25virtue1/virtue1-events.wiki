@@ -14,3 +14,15 @@ Members Attending: Deepika, Shula, Cooper, Kimi
 * Backlog: Linh, Zanab
 * UI Mockup/Storyboard: Kimi, Cooper
 * CRC Cards: Deepika, Shula
+
+# Meeting Minutes 2: October 21, 2025
+
+Members Attending: 
+
+### Attendance
+- [] Deepika
+- [] Shula
+- [] Cooper
+- [] Kimi
+- [ ] Zanab
+- [ ] Linh
