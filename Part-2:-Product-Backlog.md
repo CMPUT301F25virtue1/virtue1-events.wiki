@@ -2,13 +2,12 @@
 <body>
 <h1>Product Backlog</h1>
 <p>
-Product Backlog
 
-This backlog lists all user stories for the Event Lottery System App (CMPUT 301 project), grouped by role and sorted roughly by priority and complexity.
-To see a detailed view of user stories in progress, see our [Linko board here!](https://github.com/orgs/CMPUT301F25virtue1/projects/1/views/1)
+This backlog lists all user stories for "Linko," our Event Lottery System Application.
+To see a detailed view of user stories in progress, see our [Linko board](https://github.com/orgs/CMPUT301F25virtue1/projects/1/views/1).
 
-We have assigned each user story a risk level from low–high, and story points on a scale from 1–6 based on an average of each member's interpretation of the user stories.
-This backlog is not final — expect the story points and risk levels to change as the project continues.</p>
+Each user story is assigned a risk level from low to high, and story points on a scale from 1–6.
+This backlog is not final; the risk levels and story points may change as the project continues.</p>
 
 User Story Code | User Story Description | Risk Level | Story Points
 -- | -- | -- | --
@@ -59,69 +58,5 @@ US 03.06.01 | As an administrator, I want to be able to browse images that are u
 US 03.07.01 | As an administrator I want to remove organizers that violate app policy | high | 6
 US 03.08.01 | As an administrator, I want to review logs of all notifications sent to entrants by organizers | high | 6
 
-<hr>
-<h3>🧩 Key Features Summary</h3>
-<ul>
-<li>
-<p><strong>Pooling System</strong> – organizers draw winners from a waiting list.</p>
-</li>
-<li>
-<p><strong>QR Code Scanning</strong> – entrants can scan event posters to join or view details.</p>
-</li>
-<li>
-<p><strong>Firebase Integration</strong> – event, attendee, and check-in data stored in Firebase.</p>
-</li>
-<li>
-<p><strong>Role Separation</strong> – entrant / organizer / admin each have unique permissions.</p>
-</li>
-<li>
-<p><strong>Image Upload &amp; Geolocation</strong> – optional poster and map verification.</p>
-</li>
-</ul>
-<hr>
-
-<h2>User Story References (with mockups)</h2>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/1">US 01.01.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195940910-50f9e36d-8668-48fd-9c31-1773d820759f.png" alt="US 01.01.01"></p>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/2">US 01.02.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195943173-1c73686f-e124-4994-a14e-01aeeae27781.png" alt="US 01.02.01"></p>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/3">US 01.03.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195942051-b185ac5e-213b-4e15-9727-a53e500f931f.png" alt="US 01.03.01"></p>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/4">US 01.04.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195942101-0e3a817b-46f3-41c9-8b2a-e3756131c3d2.png" alt="US 01.04.01"></p>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/5">US 01.05.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195942157-d573fe30-94b2-4256-99b6-03938a79940f.png" alt="US 01.05.01"></p>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/6">US 01.06.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195942210-69acc948-4bfe-4fdb-954d-b40b261f0280.png" alt="US 01.06.01"></p>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/7">US 02.01.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195942255-592c8db6-02ac-490d-a1b2-2e687d806260.png" alt="US 02.01.01"></p>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/8">US 02.02.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195942355-793d28b6-aa99-4627-b917-4f6fd2b2f512.png" alt="US 02.02.01"></p>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/9">US 02.03.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195942387-c196c06b-b92e-412f-9651-6a477950a5e2.png" alt="US 02.03.01"></p>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/10">US 02.04.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195942438-ae3af73b-363b-4bfc-b67f-e15dfa931e32.png" alt="US 02.04.01"></p>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/11">US 02.05.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195942484-f380b18f-90b4-4a23-b1eb-2379e313a622.png" alt="US 02.05.01"></p>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/12">US 02.06.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195942532-99037de0-d664-4d0b-a128-e8f61fa927d5.png" alt="US 02.06.01"></p>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/13">US 02.07.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195942579-f04cbfe9-746f-48ec-a193-0c1448f86224.png" alt="US 02.07.01"></p>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/14">US 02.08.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195942631-85212894-5dd9-4e7f-996c-0c39afbe768f.png" alt="US 02.08.01"></p>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/15">US 03.01.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195942730-8c30eb1f-f621-4b34-bc1b-5d8845a2dbc2.png" alt="US 03.01.01"></p>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/16">US 03.02.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195942758-daedfb11-b3a5-49df-8732-03306212673c.png" alt="US 03.02.01"></p>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/17">US 04.01.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195942851-c3fd9ef6-f105-4332-a0d4-dd7cef075124.png" alt="US 04.01.01"></p>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/18">US 04.02.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195942892-3c3c348b-40f4-4e4f-abd1-d37ccb21e57e.png" alt="US 04.02.01"></p>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/19">US 04.03.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195942929-8e042471-b5fd-4fb0-94a9-0aa51fca90d0.png" alt="US 04.03.01"></p>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/20">US 04.04.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195942963-d7c512f5-29d6-41b0-a3bc-238383afb306.png" alt="US 04.04.01"></p>
-<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/21">US 04.05.01</a><br>
-<img src="https://user-images.githubusercontent.com/84103219/195943001-1916765d-7932-4780-a330-1b8621c95cd4.png" alt="US 04.05.01"></p></body></html><!--EndFragment-->
 </body>
 </html>
