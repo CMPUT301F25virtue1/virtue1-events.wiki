@@ -20,9 +20,9 @@ Members Attending: Deepika, Shula, Cooper, Kimi
 Members Attending: 
 
 ### Attendance
-- [] Deepika
-- [] Shula
+- [x] Deepika
+- [x] Shula
 - [] Cooper
-- [] Kimi
-- [ ] Zanab
-- [ ] Linh
+- [x] Kimi
+- [x] Zanab
+- [x] Linh
