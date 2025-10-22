@@ -22,7 +22,7 @@ Members Attending:
 ### Attendance
 - [x] Deepika
 - [x] Shula
-- [] Cooper
+- [ ] Cooper
 - [x] Kimi
 - [x] Zanab
 - [x] Linh
