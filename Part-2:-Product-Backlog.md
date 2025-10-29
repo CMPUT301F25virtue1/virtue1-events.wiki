@@ -58,5 +58,9 @@ US 03.06.01 | As an administrator, I want to be able to browse images that are u
 US 03.07.01 | As an administrator I want to remove organizers that violate app policy | high | 6
 US 03.08.01 | As an administrator, I want to review logs of all notifications sent to entrants by organizers | high | 6
 
+<h2>User Story References (with mockups)</h2>
+<p><a href="https://github.com/CMPUT301F22T02/well-fed/issues/1">US 01.01.01</a><br>
+<img src="https://user-images.githubusercontent.com/84103219/195940910-50f9e36d-8668-48fd-9c31-1773d820759f.png" alt="US 01.01.01"></p>
+
 </body>
 </html>
