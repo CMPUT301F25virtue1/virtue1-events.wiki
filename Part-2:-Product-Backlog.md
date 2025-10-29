@@ -95,7 +95,76 @@ US 03.08.01 | As an administrator, I want to review logs of all notifications se
      width="100%"
      style="height:auto; max-width:100%; border-radius:6px;" />
 
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/26">US 02.04.01</a><br>
+<img src="https://github.com/user-attachments/assets/02b8aca6-6332-44da-968c-c7acb9dd1265"
+     alt="US 02.01.01"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
 
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/27">US 02.04.02</a><br>
+<img src="https://github.com/user-attachments/assets/9a43f109-7096-4350-82bc-6e4b176059e3"
+     alt="US 02.01.01"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
+
+
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/28">US 02.05.01</a><br>
+<img src="https://github.com/user-attachments/assets/9f1ec1c1-de84-4945-8066-3f38b0bc807a"
+     alt="US 02.01.01"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
+
+
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/29">US 02.05.02</a><br>
+<img src="https://github.com/user-attachments/assets/3a0187fd-628e-4f1f-bc35-5798f136a971"
+     alt="US 02.01.01"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
+
+
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/30">US 02.05.03</a><br>
+<img src="https://github.com/user-attachments/assets/f7685455-0176-4289-bffe-aedd05b98d91"
+     alt="US 02.01.01"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
+
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/31">US 02.06.01</a><br>
+<img src="https://github.com/user-attachments/assets/f5aeb929-cd6d-4ca7-9ceb-1d1d3b881149"
+     alt="US 02.01.01"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
+
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/32">US 02.06.02</a><br>
+<img src="https://github.com/user-attachments/assets/a4c0219f-6234-4ce5-83db-e9cae90b96c8"
+     alt="US 02.06.02"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
+
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/33">US 02.06.03</a><br>
+<img src="https://github.com/user-attachments/assets/0c14bc70-3ed3-4398-866f-882473681a9e"
+     alt="US 02.06.03"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
+
+
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/34">US 02.06.04</a><br>
+<img src="https://github.com/user-attachments/assets/de4c40b2-2990-42d3-a8db-d766542a5227"
+     alt="US 02.06.04"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
+
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/35">US 02.06.05</a><br>
+<img src="https://github.com/user-attachments/assets/8e1dc455-e0cf-4f7b-97e8-b802d3b72f81"
+     alt="US 02.06.05"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
+
+
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/36">US 02.07.01</a><br>
+<img src="https://github.com/user-attachments/assets/8ace75bd-dadf-44ac-b191-04b958952955"
+     alt="US US 02.07.01"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
 
 
 
