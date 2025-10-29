@@ -162,10 +162,52 @@ US 03.08.01 | As an administrator, I want to review logs of all notifications se
 
 <p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/36">US 02.07.01</a><br>
 <img src="https://github.com/user-attachments/assets/8ace75bd-dadf-44ac-b191-04b958952955"
-     alt="US US 02.07.01"
+     alt="US 02.07.01"
      width="100%"
      style="height:auto; max-width:100%; border-radius:6px;" />
 
+
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/37">US 02.07.02</a><br>
+<img src="https://github.com/user-attachments/assets/8a2d9988-a3b8-48ad-8628-26ea0ebc71d8"
+     alt="US 02.07.02"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
+
+
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/38">US 02.07.03</a><br>
+<img src="https://github.com/user-attachments/assets/191554ac-976d-49a0-b7f8-7250216da92b"
+     alt="US 02.07.03"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
+
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/39">US 03.01.01</a><br>
+<img src="https://github.com/user-attachments/assets/4663971f-803a-4b14-b2ce-1fc1ff3e6136"
+     alt="US 03.01.01"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
+
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/40">US 03.02.01</a><br>
+<img src="https://github.com/user-attachments/assets/6b61415e-de00-4bf4-b1b5-acc74815f191"
+     alt="US 03.01.01"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
+
+
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/40">US 03.02.01</a><br>
+<img src="https://github.com/user-attachments/assets/6b61415e-de00-4bf4-b1b5-acc74815f191"
+     alt="US 03.01.01"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
+
+
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/41">US 03.03.01</a><br>
+<img src="https://github.com/user-attachments/assets/6b61415e-de00-4bf4-b1b5-acc74815f191"
+     alt="US 03.01.01"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
+
+
+<img width="1860" height="842" alt="image" src="https://github.com/user-attachments/assets/56485e9c-41a5-4a5e-92e5-a39978e50979" />
 
 
 </p>
