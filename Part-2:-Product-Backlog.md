@@ -59,10 +59,12 @@ US 03.07.01 | As an administrator I want to remove organizers that violate app p
 US 03.08.01 | As an administrator, I want to review logs of all notifications sent to entrants by organizers | high | 6
 
 <h2>User Story References (with mockups)</h2>
-<p><a https://github.com/CMPUT301F25virtue1/virtue1-events/issues/20">US 02.01.01</a><br>
-<img src="https://github.com/user-attachments/assets/3a081e44-ac4f-4f76-851f-e737dbcc42da"
-     alt="US 01.01.01"
-     width="1933" height="1267" />
+<p>
+  <a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/20">US 02.01.01</a><br>
+  <img src="https://github.com/user-attachments/assets/3a081e44-ac4f-4f76-851f-e737dbcc42da"
+       alt="US 01.01.01"
+       width="1963" height="1267" />
+</p>
 
 </body>
 </html>
