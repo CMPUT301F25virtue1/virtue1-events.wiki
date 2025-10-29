@@ -76,6 +76,24 @@ US 03.08.01 | As an administrator, I want to review logs of all notifications se
      width="100%"
      style="height:auto; max-width:100%; border-radius:6px;" />
 
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/23">US 02.02.02</a><br>
+<img src="https://github.com/user-attachments/assets/7b81e222-1466-4722-8d2f-521b6a536eff"
+     alt="US 02.01.01"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
+
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/24">US 02.02.03</a><br>
+<img src="https://github.com/user-attachments/assets/82cf8fa3-61f4-4c97-822f-b42b405dfab7"
+     alt="US 02.01.01"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
+
+
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/25">US 02.03.01</a><br>
+<img src="https://github.com/user-attachments/assets/93ff0ccc-bae9-4f37-a727-f453215e94d2"
+     alt="US 02.01.01"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
 
 
 
