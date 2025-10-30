@@ -66,71 +66,71 @@ US 03.08.01 | As an administrator, I want to review logs of all notifications se
   
  <p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/21">US 02.01.04</a><br>
  <img src="https://github.com/user-attachments/assets/f18ee9c3-7eea-44d3-bfcd-c04fc7aae0c3"
-     alt="US 02.01.01"
+     alt="US 02.01.04"
      width="100%"
      style="height:auto; max-width:100%; border-radius:6px;" />
 
  <p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/22">US 02.02.01</a><br>
  <img src="https://github.com/user-attachments/assets/51e334d5-8b28-4f3b-8598-725a59bbd79b"
-     alt="US 02.01.01"
+     alt="US 02.02.01"
      width="100%"
      style="height:auto; max-width:100%; border-radius:6px;" />
 
 <p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/23">US 02.02.02</a><br>
 <img src="https://github.com/user-attachments/assets/7b81e222-1466-4722-8d2f-521b6a536eff"
-     alt="US 02.01.01"
+     alt="US 02.02.02"
      width="100%"
      style="height:auto; max-width:100%; border-radius:6px;" />
 
 <p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/24">US 02.02.03</a><br>
 <img src="https://github.com/user-attachments/assets/82cf8fa3-61f4-4c97-822f-b42b405dfab7"
-     alt="US 02.01.01"
+     alt="US 02.02.03"
      width="100%"
      style="height:auto; max-width:100%; border-radius:6px;" />
 
 
 <p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/25">US 02.03.01</a><br>
 <img src="https://github.com/user-attachments/assets/93ff0ccc-bae9-4f37-a727-f453215e94d2"
-     alt="US 02.01.01"
+     alt="US 02.03.01"
      width="100%"
      style="height:auto; max-width:100%; border-radius:6px;" />
 
 <p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/26">US 02.04.01</a><br>
 <img src="https://github.com/user-attachments/assets/02b8aca6-6332-44da-968c-c7acb9dd1265"
-     alt="US 02.01.01"
+     alt="US 02.04.01"
      width="100%"
      style="height:auto; max-width:100%; border-radius:6px;" />
 
 <p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/27">US 02.04.02</a><br>
 <img src="https://github.com/user-attachments/assets/9a43f109-7096-4350-82bc-6e4b176059e3"
-     alt="US 02.01.01"
+     alt="US 02.04.02"
      width="100%"
      style="height:auto; max-width:100%; border-radius:6px;" />
 
 
 <p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/28">US 02.05.01</a><br>
 <img src="https://github.com/user-attachments/assets/9f1ec1c1-de84-4945-8066-3f38b0bc807a"
-     alt="US 02.01.01"
+     alt="US 02.05.01"
      width="100%"
      style="height:auto; max-width:100%; border-radius:6px;" />
 
 
 <p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/29">US 02.05.02</a><br>
 <img src="https://github.com/user-attachments/assets/3a0187fd-628e-4f1f-bc35-5798f136a971"
-     alt="US 02.01.01"
+     alt="US 02.05.02"
      width="100%"
      style="height:auto; max-width:100%; border-radius:6px;" />
 
 
 <p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/30">US 02.05.03</a><br>
 <img src="https://github.com/user-attachments/assets/f7685455-0176-4289-bffe-aedd05b98d91"
-     alt="US 02.01.01"
+     alt="US 02.05.03"
      width="100%"
      style="height:auto; max-width:100%; border-radius:6px;" />
 
 <p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/31">US 02.06.01</a><br>
 <img src="https://github.com/user-attachments/assets/f5aeb929-cd6d-4ca7-9ceb-1d1d3b881149"
-     alt="US 02.01.01"
+     alt="US 02.06.01"
      width="100%"
      style="height:auto; max-width:100%; border-radius:6px;" />
 
@@ -188,21 +188,7 @@ US 03.08.01 | As an administrator, I want to review logs of all notifications se
 
 <p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/40">US 03.02.01</a><br>
 <img src="https://github.com/user-attachments/assets/6b61415e-de00-4bf4-b1b5-acc74815f191"
-     alt="US 03.01.01"
-     width="100%"
-     style="height:auto; max-width:100%; border-radius:6px;" />
-
-
-<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/40">US 03.02.01</a><br>
-<img src="https://github.com/user-attachments/assets/6b61415e-de00-4bf4-b1b5-acc74815f191"
-     alt="US 03.01.01"
-     width="100%"
-     style="height:auto; max-width:100%; border-radius:6px;" />
-
-
-<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/41">US 03.03.01</a><br>
-<img src="https://github.com/user-attachments/assets/6b61415e-de00-4bf4-b1b5-acc74815f191"
-     alt="US 03.01.01"
+     alt="US 03.02.01"
      width="100%"
      style="height:auto; max-width:100%; border-radius:6px;" />
 
@@ -210,10 +196,15 @@ US 03.08.01 | As an administrator, I want to review logs of all notifications se
 
 <p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/41">US 03.03.01</a><br>
 <img src="https://github.com/user-attachments/assets/56485e9c-41a5-4a5e-92e5-a39978e50979"
-     alt="US 03.01.01"
+     alt="US 03.03.01"
      width="100%"
      style="height:auto; max-width:100%; border-radius:6px;" />
 
+<p><a href="https://github.com/CMPUT301F25virtue1/virtue1-events/issues/42">US 03.04.01</a><br>
+<img src="https://github.com/user-attachments/assets/95a691c7-1d7e-4bb4-bbfe-9205ef216087"
+     alt="US 03.04.01"
+     width="100%"
+     style="height:auto; max-width:100%; border-radius:6px;" />
 
 
 
