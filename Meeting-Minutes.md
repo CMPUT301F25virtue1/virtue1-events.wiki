@@ -38,3 +38,15 @@ Members Attending:
 - [x] Kimi
 - [x] Zanab
 - [x] Linh
+
+# Meeting Minutes 4: November4, 2025
+
+Members Attending: 
+
+### Attendance
+- [x] Deepika
+- [x] Shula
+- [x] Cooper
+- [x] Kimi
+- [x] Zanab
+- [x] Linh
