@@ -27,7 +27,6 @@ Members Attending:
 - [x] Zanab
 - [x] Linh
 
-
 ### Work distribution:
 * Code/Javadocs/Testing: Kimi, Deepika, Shula, Cooper
 * UML Diagram: Linh, Zanab
@@ -43,9 +42,6 @@ Members Attending:
 - [x] Kimi
 - [x] Zanab
 - [x] Linh
-
-Linh
-
 
 ### Work distribution:
 * App code: Kimi, Deepika, Shula
