@@ -27,7 +27,12 @@ Members Attending:
 - [x] Zanab
 - [x] Linh
 
-# Meeting Minutes 3: October 21, 2025
+
+### Work distribution:
+* Code/Javadocs/Testing: Kimi, Deepika, Shula, Cooper
+* UML Diagram: Linh, Zanab
+
+# Meeting Minutes 3: October 28, 2025
 
 Members Attending: 
 
@@ -39,7 +44,15 @@ Members Attending:
 - [x] Zanab
 - [x] Linh
 
-# Meeting Minutes 4: November4, 2025
+Linh
+
+
+### Work distribution:
+* App code: Kimi, Deepika, Shula
+* Javadocs/Testing: Cooper
+* UML Diagram: Linh, Zanab
+
+# Meeting Minutes 4: November 4, 2025
 
 Members Attending: 
 
