@@ -63,3 +63,7 @@ Members Attending:
 - [x] Kimi
 - [x] Zanab
 - [x] Linh
+
+# Meeting Minutes 4: November 18, 2025
+
+Members Attending: TBA
