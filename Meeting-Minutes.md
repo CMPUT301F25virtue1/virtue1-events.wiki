@@ -62,4 +62,12 @@ Members Attending:
 
 # Meeting Minutes 5: November 18, 2025
 
-Members Attending: TBA
+Members Attending: 
+
+### Attendance
+- [ ] Deepika
+- [x] Shula
+- [x] Cooper
+- [x] Kimi
+- [ ] Zanab
+- [x] Linh
