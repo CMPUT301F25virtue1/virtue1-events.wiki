@@ -78,7 +78,7 @@ Members Attending:
 
 ### Attendance
 - [x] Deepika
-- [] Shula
+- [ ] Shula
 - [x] Cooper
 - [x] Kimi
 - [x] Zanab
