@@ -60,6 +60,8 @@ Members Attending:
 - [x] Zanab
 - [x] Linh
 
+Finish what was assigned
+
 # Meeting Minutes 5: November 18, 2025
 
 Members Attending: 
@@ -72,6 +74,13 @@ Members Attending:
 - [ ] Zanab
 - [x] Linh
 
+Final user stories assigned, finish all of them by next lab, so there is time to practice the demo.
+### Work distribution:
+* Code: Everyone
+* UML: Linh/Zanab
+* Javadocs/Testing: Cooper
+* UI Storyboard: Kimi
+
 # Meeting Minutes 6: November 25, 2025
 
 Members Attending: 
@@ -83,3 +92,11 @@ Members Attending:
 - [x] Kimi
 - [x] Zanab
 - [x] Linh
+
+Only a few user stories left, finish the remaining user stories as soon as possible.
+### Work distribution:
+* Code: Kimi, Shula, Deepika
+* UML: Linh/Zanab
+* Javadocs: Cooper
+* Testing: Cooper, Shula, Deepika
+* UI Storyboard: Kimi
