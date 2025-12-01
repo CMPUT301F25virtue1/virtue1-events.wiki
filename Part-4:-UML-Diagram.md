@@ -1,0 +1,1 @@
+[The UML diagram has been updated for Part 4](https://github.com/CMPUT301F25virtue1/virtue1-events/wiki/Part-2:-User-Interface-Mockups)
