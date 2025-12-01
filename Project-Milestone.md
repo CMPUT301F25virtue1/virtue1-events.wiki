@@ -12,3 +12,6 @@
 
 
 ## Project Part 4
+- [User Interface Mockups and Storyboard Sequences Updated](https://github.com/CMPUT301F25virtue1/virtue1-events/wiki/Part-4:-User-Interface-Mockups-and-Storyboard-Sequences)
+- [UML Diagram Updated](https://github.com/CMPUT301F25virtue1/virtue1-events/wiki/Part-4:-UML-Diagram)
+- [App Demo](https://github.com/CMPUT301F25virtue1/virtue1-events/wiki/Part-4:-App-Demo)
