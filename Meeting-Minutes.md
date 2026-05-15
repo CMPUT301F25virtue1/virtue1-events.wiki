@@ -8,7 +8,7 @@ Members Attending: Deepika, Shula, Cooper, Kimi
 - [x] Cooper
 - [x] Kimi
 - [ ] Zanab
-- [ ] Linh(sick)
+- [x] Linh
 
 ### Work distribution:
 * Backlog: Linh, Zanab
